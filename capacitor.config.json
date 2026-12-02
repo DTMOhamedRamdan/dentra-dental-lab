@@ -1,0 +1,12 @@
+{
+  "appId": "com.dentra.labportal",
+  "appName": "DENTRA Lab",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#120B07",
+    "allowMixedContent": true
+  }
+}

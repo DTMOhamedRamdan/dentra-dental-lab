@@ -1,0 +1,6 @@
+{
+  "name": "DENTRA Dental Lab Portal",
+  "description": "بوابة أوردرات الأطباء ونظام معمل DENTRA Dental Lab بهوية Dark Luxury مع مخطط أسنان تشريحي Exocad وتكامل مباشر عبر SQLite وواتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
