@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --dentra-bg: #120B07;
+    --dentra-card: #1A120C;
+    --dentra-surface: #221811;
+    --dentra-gold: #C19A6E;
+    --dentra-gold-bright: #DFC096;
+    --dentra-ivory: #F0E4D4;
+    --dentra-muted: #A99582;
+    color-scheme: dark;
+  }
+
+  html {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: #120B07;
+    color: #F0E4D4;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #120B07;
+    background-image: radial-gradient(circle at 50% 0%, rgba(193, 154, 110, 0.08) 0%, rgba(18, 11, 7, 0) 55%);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+.font-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle dark espresso scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #120B07;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(193, 154, 110, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(193, 154, 110, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

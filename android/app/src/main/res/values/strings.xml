@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DENTRA Lab</string>
+    <string name="title_activity_main">DENTRA Lab</string>
+    <string name="package_name">com.dentra.labportal</string>
+    <string name="custom_url_scheme">com.dentra.labportal</string>
+</resources>
